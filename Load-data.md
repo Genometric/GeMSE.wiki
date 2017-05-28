@@ -1,9 +1,9 @@
-## Supported data types
+# Supported data types
 
 GeMSE operates on genomic features present in an _interval-based_ format, such as ChIP-seq _peaks_. GeMSE takes its input in **data** (e.g., see [this file](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/DEX_005nM_01h_GR.bed)), and **metadata** (e.g., see [this file](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/DEX_005nM_01h_GR.bed.meta)). Data and metadata are two files in the same directory with the metadata file having the same name as the data filename with a `.meta` postfix. For instance, the data file `DEX_005nM_01h_GR.bed` has `DEX_005nM_01h_GR.bed.meta` metadata file. The files are discussed in the following. 
 
 
-### Metadata
+## Metadata
 Metadata are the explanatory information of the data. GeMSE reads metadata from a plain text file, where each line in the file is an attribute-value pair. For instance:  
 
     Treatment	DEX_5nM 1h
@@ -14,11 +14,11 @@ where `Treatment` and `Antibody or target protein` are the attributes, and respe
 A user does not need to specify a metadata file, or load it separately. If a metadata file is available and following the aforementioned naming convention, then GeMSE loads the metadata files automatically when loading data files. 
 
 
-### Data 
+## Data 
 
 The data is a set of **intervals** each abstracting a characteristic of a region on the genome (e.g., ChIP-seq peaks in `BED` files, or mutation in `VCF` files). GeMSE loads data from tab-delimited files such as `BED`, ENCODE `broadPeak` and `narrowPeak`, `GTF`, or an arbitrary `CSV` file. For instance, see [this file](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/DEX_005nM_01h_GR.bed). The data files can be generally grouped in two categories: `BED`-like and `GTF`. GeMSE reads three required columns `chromosome`, `start`, and `stop`. However, depending on the file type GeMSE reads various values; discussed as follows. 
  
-* `BED`-like; e.g., `BED`, `broadPeak`, `narrowPeak`, and `CSV`. 
+#### `BED`-like; e.g., `BED`, `broadPeak`, `narrowPeak`, and `CSV`. 
   For such file types, GeMSE requires at least one numerical column. When such file types are selected, GeMSE shows the following window.
 
 ![Load CSV file](https://github.com/Genometric/GeMSE/blob/master/Tutorial-data/LoadCSV.png)
@@ -30,7 +30,7 @@ However, any line in the sample (at any part of the sample) which do not adhere 
 
 
 
-* `GTF`
+#### `GTF`
 
 
 , and at least one _numerical_ column.
