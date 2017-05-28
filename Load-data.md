@@ -20,6 +20,7 @@ The data is a set of **intervals** each abstracting a characteristic of a region
  
 * `BED`-like; e.g., `BED`, `broadPeak`, `narrowPeak`, and `CSV`. 
   For such file types, GeMSE requires at least one numerical column. When such file types are selected, GeMSE shows the following window. 
+
 ![Load CSV file](https://github.com/Genometric/GeMSE/blob/master/Tutorial-data/LoadCSV.png)
 
 
