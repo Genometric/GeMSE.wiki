@@ -1,4 +1,4 @@
-<br />
+
 # Load Data
 
 GeMSE operates on genomic features present in an _interval-based_ format, such as ChIP-seq _peaks_. GeMSE takes its input in **data** (e.g., see [this file](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/DEX_005nM_01h_GR.bed)), and **metadata** (e.g., see [this file](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/DEX_005nM_01h_GR.bed.meta)). Data and metadata are two files in the same directory with the metadata file having the same name as the data filename with a `.meta` postfix. For instance, the data file `DEX_005nM_01h_GR.bed` has `DEX_005nM_01h_GR.bed.meta` metadata file. The files are discussed in the following. 
