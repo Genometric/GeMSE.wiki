@@ -1,2 +1,19 @@
+## Supported data types
 
-[demo data](https://github.com/Genometric/GeMSE/tree/master/DemoData/A549-Immortalized-Cell-Line)
+GeMSE operates on genomic features present in an _interval-based_ format, such as ChIP-seq _peaks_. GeMSE takes its input in **data** (e.g., see [this file](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/DEX_005nM_01h_GR.bed)), and **metadata** (e.g., see [this file](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/DEX_005nM_01h_GR.bed.meta)). Data and metadata are two files in the same directory with the metadata file having the same name as the data filename with a `.meta` postfix. For instance, the data file `DEX_005nM_01h_GR.bed` has `DEX_005nM_01h_GR.bed.meta` metadata file. The files are discussed in the following. 
+
+
+### Metadata
+Metadata are the explanatory information of the data. GeMSE reads metadata from a plain text file, where each line in the file is an attribute-value pair. For instance:  
+
+    Treatment	DEX_5nM 1h
+    Antibody or target protein	GR (sc-1003)
+
+where `Treatment` and `Antibody or target protein` are the attributes, and respectively `DEX_5nM 1h` and `GR (sc-1003)` are their values.  See [this](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/DEX_005nM_01h_GR.bed.meta) file as a complete example. 
+
+A user does not need to specify a metadata file, or load it separately. If a metadata file is available and following the aforementioned naming convention, then GeMSE loads the metadata files automatically when loading data files. 
+
+
+### Data 
+
+  The data can be loaded from tab-delimited files: `BED`, ENCODE `broadPeak` and `narrowPeak`, `GTF`, and an arbitrary `CSV` file. For instance, see [this file](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/DEX_005nM_01h_GR.bed)
