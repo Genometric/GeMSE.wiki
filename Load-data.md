@@ -16,4 +16,12 @@ A user does not need to specify a metadata file, or load it separately. If a met
 
 ### Data 
 
-The data is a set of **intervals** each abstracting a characteristic of a region on the genome (e.g., ChIP-seq peaks in `BED` files, or mutation in `VCF` files). GeMSE loads data from tab-delimited files such as `BED`, ENCODE `broadPeak` and `narrowPeak`, `GTF`, or an arbitrary `CSV` file. For instance, see [this file](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/DEX_005nM_01h_GR.bed).
+The data is a set of **intervals** each abstracting a characteristic of a region on the genome (e.g., ChIP-seq peaks in `BED` files, or mutation in `VCF` files). GeMSE loads data from tab-delimited files such as `BED`, ENCODE `broadPeak` and `narrowPeak`, `GTF`, or an arbitrary `CSV` file. For instance, see [this file](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/DEX_005nM_01h_GR.bed). The data files can be generally grouped in two categories: 
+* `BED`-like
+
+
+* `GTF`
+
+
+GeMSE reads three required columns `chromosome`, `start`, and `stop`, and at least one _numerical_ column.
+
