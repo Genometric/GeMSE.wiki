@@ -19,10 +19,11 @@ A user does not need to specify a metadata file, or load it separately. If a met
 The data is a set of **intervals** each abstracting a characteristic of a region on the genome (e.g., ChIP-seq peaks in `BED` files, or mutation in `VCF` files). GeMSE loads data from tab-delimited files such as `BED`, ENCODE `broadPeak` and `narrowPeak`, `GTF`, or an arbitrary `CSV` file. For instance, see [this file](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/DEX_005nM_01h_GR.bed). The data files can be generally grouped in two categories: `BED`-like and `GTF`. GeMSE reads three required columns `chromosome`, `start`, and `stop`. However, depending on the file type GeMSE reads various values; discussed as follows. 
  
 * `BED`-like; e.g., `BED`, `broadPeak`, `narrowPeak`, and `CSV`. 
-  For such file types, GeMSE requires at least one numerical column. When such file types are selected, GeMSE shows the following window. 
+  For such file types, GeMSE requires at least one numerical column. When such file types are selected, GeMSE shows the following window.
 
 ![Load CSV file](https://github.com/Genometric/GeMSE/blob/master/Tutorial-data/LoadCSV.png)
 
+  Section **1** shows the first few lines (15 lines) of the selected sample. Section **2** provides an options of specifying the number of header lines which should not be read. However, any line in the sample (at any part of the sample) which do not adhere to the requirements (e.g., the required `chromosome`, `start`, and `stop`) and the user-defined parameters, will be ignored by GeMSE.  
 
 
 
