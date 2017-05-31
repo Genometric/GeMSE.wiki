@@ -14,7 +14,7 @@ Features to generate genometric space, and plotting options. The UI elements are
 - `Determined Attributes`: this combobox lists all the numerical attributes read from the source files. The values of this attribute from the imported data set the values in genometric space cells.
 - `Create Genometric Space`: initializes a genometric space using the selected feature and attribute. This operation deletes the history.
 - `Auto Cell Size`: if checked, lets GeMSE to automatically adjust cell sizes of the heatmap to fit it in the panel. The minimum size is `1`. If there are more cells that can not fit in the panel with cell dimension `≤1`, then GeMSE sets the panel scrollable. If unchecked, user defines cell dimensions.  
-- `Auto Update Plot`: if checked, GeMSE automatically updates the heatmap and grid view of the genometric space at each new transition or traverse on the [history tree structure](#Panel-3). 
+- `Auto Update Plot`: if checked, GeMSE automatically updates the heatmap and grid view of the genometric space at each new transition or traverse on the [history tree structure](#panel-3). 
 - `Plot Heatmap`: manually updates heatmap and grid view. 
 
 ### Panel 3
