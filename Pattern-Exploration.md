@@ -65,3 +65,5 @@ This table counts _attribute-value_ pairs read from samples metadata for each of
 
 
 - Patterns of rows:  
+
+![Elbow panel](https://github.com/Genometric/GeMSE/blob/master/TutorialData/Pattern-region-metadata.png)
