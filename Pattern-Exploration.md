@@ -44,3 +44,22 @@ This panel visualizes the determined patterns on heatmap. The panel uses two hea
 
 
 ### 3.2. `Metadata Aggregates` 
+This pattern explains the determined patterns using samples metadata. Accordingly, it has two behaviors depending on the domain for pattern finding. 
+
+- Patterns of columns: 
+Based on the number of clusters, GeMSE determines a table such as the following
+
+| Attribute                  | Value                 | P_0 | P_1 | P_2 | P_3 | P_4 | P_5 | P_6 |
+| :------------------------- |:--------------------- | :-- | :---| :---| :---| :---| :---| :---|
+| Lab producing data         |	Myers - Hudson Alpha | 17  | 0   | 2   | 0   | 1   | 1   | 1   |
+| Treatment                  | DEX_100nM 0h          | 0   | 1   | 0   | 0   | 0   | 0   | 0   |
+| Library Protocol           | NA                    | 0   | 0   | 0   | 1   | 0   | 0   | 0   |
+| Treatment                  | DEX_100nM 4h          | 0   | 1   | 0   | 0   | 0   | 0   | 0   |
+| Antibody or target protein | GR (sc-1003)          | 3   | 0   | 0   | 0   | 0   | 0   | 0   |
+| Treatment                  | DEX_100nM 8h          | 0   | 1   | 0   | 0   | 0   | 0   | 0   |
+| Library Protocol           | HiSeq 2500            | 0   | 10  | 0   | 0   | 0   | 0   | 0   |
+| Treatment                  | EtOH 0.02% 1h         | 10  | 0   | 1   | 0   | 1   | 1   | 0   |
+| Library Protocol           | ChIP AMpure XP        | 9   | 0   | 0   | 0   | 1   | 1   | 1   |
+| Antibody or target protein | PBX3 (sc-891)         | 0   | 0   | 0   | 0   | 0   | 0   | 1   |
+
+ 
