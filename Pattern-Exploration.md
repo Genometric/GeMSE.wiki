@@ -51,15 +51,17 @@ Based on the number of clusters, GeMSE determines a table such as the following
 
 | Attribute                  | Value                 | P_0 | P_1 | P_2 | P_3 | P_4 | P_5 | P_6 |
 | :------------------------- |:--------------------- | :-- | :---| :---| :---| :---| :---| :---|
-| Lab producing data         |	Myers - Hudson Alpha | 17  | 0   | 2   | 0   | 1   | 1   | 1   |
-| Treatment                  | DEX_100nM 0h          | 0   | 1   | 0   | 0   | 0   | 0   | 0   |
-| Library Protocol           | NA                    | 0   | 0   | 0   | 1   | 0   | 0   | 0   |
-| Treatment                  | DEX_100nM 4h          | 0   | 1   | 0   | 0   | 0   | 0   | 0   |
 | Antibody or target protein | GR (sc-1003)          | 3   | 0   | 0   | 0   | 0   | 0   | 0   |
-| Treatment                  | DEX_100nM 8h          | 0   | 1   | 0   | 0   | 0   | 0   | 0   |
-| Library Protocol           | HiSeq 2500            | 0   | 10  | 0   | 0   | 0   | 0   | 0   |
-| Treatment                  | EtOH 0.02% 1h         | 10  | 0   | 1   | 0   | 1   | 1   | 0   |
+| Antibody or target protein | USF1 (sc-229)         | 2   | 0   | 0   | 0   | 0   | 0   | 0   |
 | Library Protocol           | ChIP AMpure XP        | 9   | 0   | 0   | 0   | 1   | 1   | 1   |
-| Antibody or target protein | PBX3 (sc-891)         | 0   | 0   | 0   | 0   | 0   | 0   | 1   |
+| Library Protocol           | HiSeq 2500            | 0   | 10  | 0   | 0   | 0   | 0   | 0   |
+| Library Protocol           | NA                    | 0   | 0   | 0   | 1   | 0   | 0   | 0   |
+| Treatment                  | DEX_100nM 0h          | 0   | 1   | 0   | 0   | 0   | 0   | 0   |
+| Treatment                  | DEX_100nM 4h          | 0   | 1   | 0   | 0   | 0   | 0   | 0   |
+| Treatment                  | DEX_100nM 8h          | 0   | 1   | 0   | 0   | 0   | 0   | 0   |
+| Treatment                  | EtOH 0.02% 1h         | 10  | 0   | 1   | 0   | 1   | 1   | 0   |
 
- 
+This table counts _attribute-value_ pairs read from samples metadata for each of the patterns. For instance, `3` of the samples in `P_0` are experiments targeting `GR (sc-1003)` protein, and `2` of the samples in this pattern are targeting the protein `USF1 (sc-229)`. Or, the library protocol of only the samples in `P_1` is `HiSeq 2500`. 
+
+
+- Patterns of rows:  
