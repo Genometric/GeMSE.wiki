@@ -1,0 +1,46 @@
+# Interface
+
+![Dendrogram Panel](https://github.com/Genometric/GeMSE/blob/master/TutorialData/Pattern-Interface.png)
+
+The pattern interface consists of three sections: 
+
+## 1. Controllers to initiate a pattern search process
+ Use `Domain` to choose for searching for patterns on `Rows (regions)` or `Columns (samples)`. Then choose distance metric using `Metric` dropdown. The options for distance metric are:
+
+    - Euclidean Distance
+    - Manhattan Distance
+    - Earth Movers Distance
+    - Chebyshev Distance
+    - Canberra Distance
+    - Pearson Correlation Coefficient.
+
+    Check `Plot Elbow method data`, if you want to see the variance of percentage between various number of clusters used for suggesting a number of clusters. The elbow output panel is similar to the following. 
+
+![Elbow panel](https://github.com/Genometric/GeMSE/blob/master/TutorialData/Elbow-panel.png)
+
+
+## 2. Controllers for setting the number of patterns
+GeMSE provides three features for setting the number of patterns: 
+
+- `Number of clusters` 
+- `Height from Root' (see [this description](https://github.com/Genometric/GeMSE/wiki/Dendrogram-panel#distance-to-root-height))
+- `Distance between children` (see [this description](https://github.com/Genometric/GeMSE/wiki/Dendrogram-panel#distance-between-children))
+
+GeMSE sets the minimum and maximum value of the three sliders to the possible values based on the clustering result. GeMSE automatically updates the sliders and all pattern extraction menus, once a slider value is changed. 
+
+
+## 3. Patterns, and their extension and description
+This section explains extracted patterns in three tabs described as it follows. 
+
+### 3.1. `Patterns` 
+This panel visualizes the determined patterns on heatmap. The panel uses two heatmaps:
+- A heatmap on the center of the panel which shows the determined patterns. Each pattern consists of at least one region/sample. The central panel visualizes each pattern using the first region/sample in the pattern. Also, it labels the row/column using the label of the visualized region/sample. Use can see all the regions/samples composing the pattern using `Pattern Details` tab (see THIS SECTION). 
+
+- A heatmap to the left (if searching for patterns of regions), or to the top (if searching for patterns on samples) of heatmap in the center. 
+    - If searching for patterns of regions: this heatmap has `1` column and `n` rows, where `n` is the number of patterns. 
+    - If searching for the patterns on columns: this heatmap has `1` row, and `n` columns, where `n` is the number of patterns. 
+
+    This heatmap shows the **count** of each pattern; where the `n`th cell, refers to the `n`th pattern. These cells are labeled as `P_X: Y`, where `X` is the number of the pattern, and `Y` is the count of the pattern (which is also visualized on by the heatmap cell).
+
+
+### 3.2. `Metadata Aggregates` 
