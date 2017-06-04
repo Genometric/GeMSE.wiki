@@ -65,5 +65,14 @@ This table counts _attribute-value_ pairs read from samples metadata for each of
 
 
 - Patterns of rows:  
+  GeMSE displays a list of patterns and their count. User chooses one of the patterns, and GeMSE displays a table of its metadata with values being the count of the displayed _attribute-value_ pair in a sample (columns). A portion of the table is as the following. 
+
+| Attribute                  | Value                 | Dex 5nM 1h | Dex 50nM 1h | Dex 100nM 0h | Dex 100nM 1h |
+| :------------------------- |:--------------------- | :---| :---| :---| :---|
+| Antibody or target protein | GR (sc-1003)          | 51  | 51  | 0   | 0   |
+| Antibody or target protein | JUNB                  | 0   | 0   | 51  | 51  |
+| Library Protocol           | PCR 1-round           | 51  | 51  | 0   | 0   |
+| Library Protocol           | HiSeq 2500            | 0   | 0   | 51  | 51  |
+
 
 ![Elbow panel](https://github.com/Genometric/GeMSE/blob/master/TutorialData/Pattern-region-metadata.png)
