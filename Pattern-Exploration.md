@@ -75,3 +75,21 @@ This table counts _attribute-value_ pairs read from samples metadata for each of
 | Antibody or target protein | JUNB                  | 0   | 0   | 51  | 51  |
 | Library Protocol           | PCR 1-round           | 51  | 51  | 0   | 0   |
 | Library Protocol           | HiSeq 2500            | 0   | 0   | 51  | 51  |
+
+
+### 3.3 `Pattern Details`
+
+![Pattern Details](https://github.com/Genometric/GeMSE/blob/master/TutorialData/Pattern-Details-Heatmap.png)
+
+This panels provides features for exploring each of the patterns. User can choose to see: 
+- descriptive metadata (e.g., gene name) of each of the patterns. GeMSE displays a table such the following the `gene`s involved in the selected pattern.
+
+| index | gene_name |
+| :-----| :---------|
+| 0     | ESPL1     |
+| 1     | HOXC4     |
+| 2     | NCOA1     |
+
+
+
+- The regions/samples composing the pattern on a heatmap (as in the above figure) or a table. 
