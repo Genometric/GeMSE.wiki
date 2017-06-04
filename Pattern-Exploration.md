@@ -44,7 +44,9 @@ This panel visualizes the determined patterns on heatmap. The panel uses two hea
 
 
 ### 3.2. `Metadata Aggregates` 
-This pattern explains the determined patterns using samples metadata. Accordingly, it has two behaviors depending on the domain for pattern finding. 
+Explains the determined patterns using samples metadata. Accordingly, it has two behaviors depending on the domain for pattern finding. 
+
+![Elbow panel](https://github.com/Genometric/GeMSE/blob/master/TutorialData/Pattern-region-metadata.png)
 
 - Patterns of columns: 
 Based on the number of clusters, GeMSE determines a table such as the following
@@ -73,6 +75,3 @@ This table counts _attribute-value_ pairs read from samples metadata for each of
 | Antibody or target protein | JUNB                  | 0   | 0   | 51  | 51  |
 | Library Protocol           | PCR 1-round           | 51  | 51  | 0   | 0   |
 | Library Protocol           | HiSeq 2500            | 0   | 0   | 51  | 51  |
-
-
-![Elbow panel](https://github.com/Genometric/GeMSE/blob/master/TutorialData/Pattern-region-metadata.png)
