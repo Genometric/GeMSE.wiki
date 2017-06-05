@@ -88,7 +88,7 @@ This operation clusters data using `Agglomerative Hierarchical Clustering`. The 
 - Average linkage 
 - Complete linkage
 
-And clustering can be applied on rows, columns, or both (requires a connection to `R` to be set a prior). The clustering metrics are: 
+And clustering can be applied on rows, columns, or both (requires a connection to `R` to be set a prior, see [setup page](https://github.com/Genometric/GeMSE/wiki/Connect-to-R)). The clustering metrics are: 
 - Euclidean Distance
 - Manhattan Distance
 - Earth Movers Distance
