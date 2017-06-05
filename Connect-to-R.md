@@ -1,7 +1,9 @@
 # Connect to `R`
 GeMSE uses a connection to `R` for two applications: 
 - an alternative way of plotting data (uses `R` instead of the built-in heatmap function). 
-- bi-clustering.
+- bi-clustering; e.g., see the following figure. 
+
+![Biclustering](https://github.com/Genometric/GeMSE/blob/master/TutorialData/Biclustering.png)
 
 ## Requirements
 - Install `R` (download and install from any of [these](https://cran.r-project.org/mirrors.html) mirrors). 
