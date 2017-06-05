@@ -25,7 +25,7 @@ GeMSE uses a connection to `R` for two applications:
 
 - make sure the package `ape` is installed. You can check it as the following in `R`: 
 
-      library (ape)
+      library(ape)
 
     If you don't receive an error, then the package is installed. You can install this package using the following command: 
 
