@@ -23,7 +23,7 @@ The pattern interface consists of three sections:
 GeMSE provides three features for setting the number of patterns: 
 
 - `Number of clusters` 
-- `Height from Root' (see [this description](https://github.com/Genometric/GeMSE/wiki/Dendrogram-panel#distance-to-root-height))
+- `Height from Root` (see [this description](https://github.com/Genometric/GeMSE/wiki/Dendrogram-panel#distance-to-root-height))
 - `Distance between children` (see [this description](https://github.com/Genometric/GeMSE/wiki/Dendrogram-panel#distance-between-children))
 
 GeMSE sets the minimum and maximum value of the three sliders to the possible values based on the clustering result. GeMSE automatically updates the sliders and all pattern extraction menus, once a slider value is changed. 
