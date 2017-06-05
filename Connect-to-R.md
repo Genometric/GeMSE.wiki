@@ -1,4 +1,7 @@
 # Connect to `R`
+GeMSE uses a connection to `R` for two applications: 
+- an alternative way of plotting data (uses `R` instead of the built-in heatmap function). 
+- bi-clustering.
 
 ## Requirements
 - Install `R` (download and install from any of [these](https://cran.r-project.org/mirrors.html) mirrors). 
@@ -28,7 +31,7 @@
 
 
 ## Setup GeMSE
-On GeMSE main window, go to `Tools > Options` and choose `use R package gplots ( heatmap 2 ) for heatmap`. Then write the path to `Rscript` in the `Rscript path` textbox. Click on `OK` button, and then all the heatmaps will be plotted using `R`. 
+On GeMSE main window, go to `Tools > Options` and choose `use R package gplots ( heatmap 2 ) for heatmap`. Then write the path to `Rscript` in the `Rscript path` textbox. Click on `OK` button.
 
 
 
