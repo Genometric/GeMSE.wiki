@@ -1,5 +1,4 @@
 
-1. [Introduction](https://github.com/Genometric/GeMSE/wiki/GeMSE-Support)
 2. [Interface](https://github.com/Genometric/GeMSE/wiki/Interface)
 3. [Load data](https://github.com/Genometric/GeMSE/wiki/Load-Data)
 4. [Transitions](https://github.com/Genometric/GeMSE/wiki/Transitions)
