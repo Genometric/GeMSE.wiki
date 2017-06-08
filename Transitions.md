@@ -26,10 +26,10 @@ This transition has the following arguments:
 
 Sorts in `Ascending` or `Descending` order the selected genometric space based on various attributes.
 
-`Sorting Area` is the domain of the attributes for a sort criterion; hence, `Metadata` and `Sorting domain` are options vary depending on the `Sorting Area` option. The `Sorting Area`s are as follows:  
-- Columns Metadata: sorts columns based on the metadata of the loaded samples. When this option is selected, GeMSE populated the `Metadata` dropdown with all the loaded metadata attributes. User chooses an option, then clicks on the `Add` button to add the criterion. Multiple attributes can be defined, and columns will be sorted based on the attributes in their entered order. 
+`Sorting Area` is the domain of the attributes for a sort criterion; hence, `Metadata` and `Sorting domain` are options that vary depending on the `Sorting Area` option. The `Sorting Area`s are as follows:  
+- Columns Metadata: sorts columns based on the metadata of the loaded samples. When this option is selected, GeMSE populates the `Metadata` dropdown with all the loaded metadata attributes. User chooses an option, then clicks on the `Add` button to add the criterion. Multiple attributes can be defined, and columns will be sorted based on the attributes in their entered order. 
 - Rows Metadata: sorts rows based on a `string` attribute of the loaded samples (e.g., gene name).
-- Columns Contents: sorts columns based on the values in the cells. User defines a range of columns whose cells should be used for sorting, using the `Range From` and `To` arguments. If the `To` argument is set more than the number of columns, GeMSE automatically adds only the available column having click the `Add` button.
+- Columns Contents: sorts columns based on the values in the cells. User defines a range of columns whose cells should be used for sorting, using the `Range From` and `To` arguments. If the `To` argument is set more than the number of columns, GeMSE automatically adds only the available column having clicked the `Add` button.
 - Rows Contents: sorts rows based on the values defined in the cells. Parameter setting is similar to `Columns Contents`. 
 
 ![Sort Options](https://raw.githubusercontent.com/Genometric/GeMSE/master/TutorialData/Options-Sort.png)
