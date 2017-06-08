@@ -2,7 +2,7 @@
 
 # How to apply a transition?
 Follow these procedure to apply a transition: 
-1. From _start-transition tree_, choose a node on which the transition should be applied.
+1. From [start-transition tree](https://github.com/Genometric/GeMSE/wiki/Interface#panel-3), choose a node on which the transition should be applied.
 2. Choose a transition from `Operations` dropdown. 
 3. (Optional) assign a label for the transition in the `Operation Label` textbox.
 4. Set up the transition-specific parameters.
