@@ -53,7 +53,7 @@ Note that, the defined mappings are discreet (see [`Discretize`](#Discretize) fo
 # Discretize
 Unlike `Rewrite`, `Discretize` is a contiguous rewrite. Similar to `Rewrite`, `Discretize` can be applied on a sub-genometric space of a selected genometric space. The operation is setup as following.
 
-Choose a `break` point. This point divides the values in two groups: 
+Choose a `break` point. This point divides the values of the selected genometric space in two groups: 
 1. the values less than or equal to the `break` and greater than a previously defined smaller `break`. All the values in this range are replaced with the `value` entered in the textbox to the left of the `break` textbox. Or, not changed if `Change` is unchecked. 
 2. the values greater than the `break` and less than a previously defined greater `break`. All the values in this range are replaced with the `value` entered in the textbox to the right of the `break` textbox. Or, not changed if `Change` is unchecked. 
 
