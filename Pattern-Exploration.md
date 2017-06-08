@@ -1,3 +1,9 @@
+You can search for patterns on each of the genometric spaces of [state-transition tree](https://github.com/Genometric/GeMSE/wiki/Interface#panel-3). To do this: 
+1. Select a node on `state-transition tree`
+2. Goto `Tools > Search Pattern`
+
+The pattern search window is explained in the following. 
+
 # Interface
 
 ![Dendrogram Panel](https://github.com/Genometric/GeMSE/blob/master/TutorialData/Pattern-Interface.png)
