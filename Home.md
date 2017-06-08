@@ -1,8 +1,24 @@
 
+<br> </br>
 
-## The following video explains GeMSE's mission. 
+## The following video explains GeMSE's mission, and more videos are at [this playlist](https://youtu.be/B0hVsd9SE5Q?list=PLfWxoOMC6swJBgu4nIDgsoXO_sLuGnIqF).
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/75FCAoSmioA/0.jpg)](https://www.youtube.com/watch?v=75FCAoSmioA)
+
+# Documentation
+1. [Interface](https://github.com/Genometric/GeMSE/wiki/Interface)
+2. [Load data](https://github.com/Genometric/GeMSE/wiki/Load-Data)
+3. [Transitions](https://github.com/Genometric/GeMSE/wiki/Transitions)
+4. [Dendrogram Panel](https://github.com/Genometric/GeMSE/wiki/Dendrogram-panel)
+5. [Pattern Exploration](https://github.com/Genometric/GeMSE/wiki/Pattern-Exploration)
+6. [Connect to R](https://github.com/Genometric/GeMSE/wiki/Connect-to-R)
+
+
+# Requirements 
+The GeMSE application is packed with all its dependencies. However, you need to do the following setups: 
+- make sure `Java Runtime Environment` (version 8 or newer) is installed. You can download it from [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+- [Optional] [configure `R`](https://github.com/Genometric/GeMSE/wiki/Connect-to-R).
+
 
 
 # Quick start
@@ -23,10 +39,7 @@ See [this video](https://www.youtube.com/watch?v=h9FbXNukdQY) on how to load the
 
  
 
-# Requirements 
-The GeMSE application is packed with all its dependencies. However, you need to do the following setups: 
-- make sure `Java Runtime Environment` (version 8 or newer) is installed. You can download it from [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
-- [Optional] [configure `R`](https://github.com/Genometric/GeMSE/wiki/Connect-to-R).
+
 
 
 # Download Sample Data
