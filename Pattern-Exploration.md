@@ -5,7 +5,7 @@
 The pattern interface consists of three sections: 
 
 ## 1. Controllers to initiate a pattern search process
- Use `Domain` to choose for searching for patterns on `Rows (regions)` or `Columns (samples)`. Then choose distance metric using `Metric` dropdown. The options for distance metric are:
+ Use `Domain` to choose for searching for patterns of `Rows (regions)` or `Columns (samples)`. Then choose distance metric using `Metric` dropdown. The options for distance metric are:
 
     - Euclidean Distance
     - Manhattan Distance
@@ -34,13 +34,13 @@ This section explains extracted patterns in three tabs described as it follows.
 
 ### 3.1. `Patterns` 
 This panel visualizes the determined patterns on heatmap. The panel uses two heatmaps:
-- A heatmap on the center of the panel which shows the determined patterns. Each pattern consists of at least one region/sample. The central panel visualizes each pattern using the first region/sample in the pattern. Also, it labels the row/column using the label of the visualized region/sample. Use can see all the regions/samples composing the pattern using `Pattern Details` tab (see THIS SECTION). 
+- A heatmap on the center of the panel which shows the determined patterns. Each pattern consists of at least one region/sample. The central panel visualizes each pattern using the first region/sample in the pattern. Also, it labels the row/column using the label of the visualized region/sample. User can see all the regions/samples composing the pattern using `Pattern Details` tab (see [pattern details section](https://github.com/Genometric/GeMSE/wiki/Pattern-Exploration#3-patterns-and-their-extension-and-description)). 
 
-- A heatmap to the left (if searching for patterns of regions), or to the top (if searching for patterns on samples) of heatmap in the center. 
+- A heatmap to the left (if searching for patterns of regions), or to the top (if searching for patterns of samples) of heatmap in the center. 
     - If searching for patterns of regions: this heatmap has `1` column and `n` rows, where `n` is the number of patterns. 
-    - If searching for the patterns on columns: this heatmap has `1` row, and `n` columns, where `n` is the number of patterns. 
+    - If searching for the patterns of columns: this heatmap has `1` row, and `n` columns, where `n` is the number of patterns. 
 
-    This heatmap shows the **count** of each pattern; where the `n`th cell, refers to the `n`th pattern. These cells are labeled as `P_X: Y`, where `X` is the number of the pattern, and `Y` is the count of the pattern (which is also visualized on by the heatmap cell).
+    This heatmap shows the **count** of each pattern; where the `n`th cell, refers to the `n`th pattern. These cells are labeled as `P_X: Y`, where `X` is the number of the pattern, and `Y` is the count of the regions/samples having that pattern (which is also visualized on by the heatmap cell).
 
 
 ### 3.2. `Metadata Aggregates` 
@@ -67,7 +67,7 @@ This table counts _attribute-value_ pairs read from samples metadata for each of
 
 
 - Patterns of rows:  
-  GeMSE displays a list of patterns and their count. User chooses one of the patterns, and GeMSE displays a table of its metadata with values being the count of the displayed _attribute-value_ pair in a sample (columns). A portion of the table is as the following. 
+  GeMSE displays a list of patterns and their count. User chooses one of the patterns, and GeMSE displays a table of its metadata with values being the count of the displayed _attribute-value_ pair in each of the samples (columns). A portion of the table is as the following. 
 
 | Attribute                  | Value                 | Dex 5nM 1h | Dex 50nM 1h | Dex 100nM 0h | Dex 100nM 1h |
 | :------------------------- |:--------------------- | :---| :---| :---| :---|
@@ -81,7 +81,7 @@ This table counts _attribute-value_ pairs read from samples metadata for each of
 
 ![Pattern Details](https://github.com/Genometric/GeMSE/blob/master/TutorialData/Pattern-Details-Heatmap.png)
 
-This panels provides features for exploring each of the patterns. User can choose to see: 
+This panel provides features for exploring each of the patterns. User can choose to see: 
 - descriptive metadata (e.g., gene name) of each of the patterns. GeMSE displays a table such the following the `gene`s involved in the selected pattern.
 
 | index | gene_name |
