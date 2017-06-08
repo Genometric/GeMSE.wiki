@@ -1,3 +1,5 @@
+### The following video explains how to load data in GeMSE. 
+[![Interface](https://img.youtube.com/vi/h9FbXNukdQY/0.jpg)](https://youtu.be/h9FbXNukdQY?list=PLfWxoOMC6swJBgu4nIDgsoXO_sLuGnIqF)
 
 # Load Data
 
@@ -5,7 +7,9 @@ GeMSE operates on genomic features present in an _interval-based_ format, such a
 
 
 ## Metadata
-Metadata are the explanatory information of the data. GeMSE reads metadata from a plain text file, where each line in the file is an attribute-value pair. For instance:  
+The metadata files provide explanatory information of the data. The metadata files are optional, and they are automatically loaded if present (if they follow the aforementioned naming convention); if not present, data still will be loaded but without explanatory information.
+
+The metadata is a plain text file, where each line in the file is an attribute-value pair. For instance:  
 
     Treatment	DEX_5nM 1h
     Antibody or target protein	GR (sc-1003)
