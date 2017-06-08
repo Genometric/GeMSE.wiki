@@ -1,8 +1,12 @@
+### See the following video for the pattern exploration in action. 
+[![Pattern Exploration](https://img.youtube.com/vi/n2wXoT21o94/0.jpg)](https://youtu.be/n2wXoT21o94?t=2m35s)
+
 You can search for patterns on each of the genometric spaces of [state-transition tree](https://github.com/Genometric/GeMSE/wiki/Interface#panel-3). To do this: 
 1. Select a node on `state-transition tree`
 2. Goto `Tools > Search Pattern`
 
 The pattern search window is explained in the following. 
+
 
 # Interface
 
