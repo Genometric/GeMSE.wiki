@@ -10,7 +10,7 @@ A table of the imported files name.
 
 ### Panel 2
 Features to generate genometric space, and plotting options. The UI elements are explained as follows. 
-- `Determined Features`: imported data can define different features (e.g., gene, or CDS); this combobox allows user to generate a genometric space for one of the features, or _all_. Multiple feature are available when (a) imported samples are in `GTF` format, or (b) data are mapped (converted from heterogeneous to homogeneous) using a reference sample in `GTF` format. 
+- `Determined Features`: imported data can define different features (e.g., gene, or CDS); this combobox allows user to generate a genometric space for one of the features, or _all_. Multiple features are available when (a) imported samples are in `GTF` format, or (b) data are mapped (converted from heterogeneous to homogeneous) using a reference sample in `GTF` format. 
 - `Determined Attributes`: this combobox lists all the numerical attributes read from the source files. The values of this attribute from the imported data set the values in genometric space cells.
 - `Create Genometric Space`: initializes a genometric space using the selected feature and attribute. This operation deletes the history.
 - `Auto Cell Size`: if checked, lets GeMSE to automatically adjust cell sizes of the heatmap to fit it in the panel. The minimum size is `1`. If there are more cells that can not fit in the panel with cell dimension `≤1`, then GeMSE sets the panel scrollable. If unchecked, user defines cell dimensions.  
