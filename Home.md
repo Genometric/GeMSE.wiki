@@ -7,7 +7,7 @@
 
 # Quick start
 
-1. Download the three dummy files from [here](https://github.com/Genometric/GeMSE/tree/master/DemoData/Homogeneous-data).
+1. Download the three dummy files at [this page](https://github.com/Genometric/GeMSE/tree/master/DemoData/Homogeneous-data).
 2. [Download](https://github.com/Genometric/GeMSE/blob/master/GeMSE/Build/GeMSE-latest-version.jar) the latest version of GeMSE.
 3. Goto `File > Load`, and in the opened window, browse to the folder in which the files of step #1 are downloaded.
 4. Make sure the file type is set to `Browser Extensible Data (BED)`. 
