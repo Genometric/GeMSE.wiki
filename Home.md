@@ -1,5 +1,5 @@
 
-## The following video explains GeMSE's mission, and more videos are at [this playlist](https://youtu.be/B0hVsd9SE5Q?list=PLfWxoOMC6swJBgu4nIDgsoXO_sLuGnIqF).
+## The following video explains GeMSE's mission, and more videos explaining how to use it, are at [this playlist](https://youtu.be/B0hVsd9SE5Q?list=PLfWxoOMC6swJBgu4nIDgsoXO_sLuGnIqF).
 
 [![GeMSE intro](https://img.youtube.com/vi/75FCAoSmioA/0.jpg)](https://www.youtube.com/watch?v=75FCAoSmioA)
 
@@ -21,7 +21,7 @@ The GeMSE application is packed with all its dependencies. However, you need to 
 
 # Quick start
 
-1. Download the three dummy files at [this page](https://github.com/Genometric/GeMSE/tree/master/DemoData/Homogeneous-data).
+1. Download the three dummy files from [this page](https://github.com/Genometric/GeMSE/tree/master/DemoData/Homogeneous-data).
 2. [Download](https://github.com/Genometric/GeMSE/blob/master/GeMSE/Build/GeMSE-latest-version.jar) the latest version of GeMSE, and run it by double clicking on the file. 
 3. Goto `File > Load`, and in the opened window, browse to the folder in which the files of step #1 are downloaded.
 4. Make sure the file type is set to `Browser Extensible Data (BED)`. 
