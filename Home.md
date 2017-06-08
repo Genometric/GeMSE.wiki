@@ -23,3 +23,14 @@ See [this video](https://www.youtube.com/watch?v=h9FbXNukdQY) on how to load the
 
  
 
+# Requirements 
+The GeMSE application is packed with all its dependencies. However, you need to do the following setups: 
+- make sure `Java Runtime Environment` (version 8 or newer) is installed. You can download it from [here](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+- [Optional] [configure `R`](https://github.com/Genometric/GeMSE/wiki/Connect-to-R).
+
+
+# Download Sample Data
+(_See [this](https://github.com/Genometric/GeMSE/wiki/Load-Data) page on how to load files_) 
+- Download three dummy homogeneous files from [here](https://github.com/Genometric/GeMSE/tree/master/DemoData/Homogeneous-data), and three dummy heterogeneous files and a reference sample from [here](https://github.com/Genometric/GeMSE/tree/master/DemoData/Heterogeneous-data) ([what are homogeneous/heterogeneous files?](https://github.com/Genometric/GeMSE/wiki/Load-Data#homogeneous-and-heterogeneous-files)). See [this video](https://youtu.be/h9FbXNukdQY?list=PLfWxoOMC6swJBgu4nIDgsoXO_sLuGnIqF) on how to load these files.
+
+- Download real data and metadata from [this page](https://github.com/Genometric/GeMSE/tree/master/DemoData/A549-Immortalized-Cell-Line). These files were originally downloaded from ENCODE ([links to the source files](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/Refs.md)), then are processed using [MuSERA](https://www.ncbi.nlm.nih.gov/pubmed/27013647) (using [this](https://github.com/Genometric/GeMSE/blob/master/DemoData/A549-Immortalized-Cell-Line/MuSERA%20batch-mode%20at-Job.xml) at-Job file).
