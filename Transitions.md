@@ -1,9 +1,11 @@
 <b />
 
-# How to apply a transition?
+# Transitions and how to apply them?
+GeMSE supports the following transitions: [Extract](#extract), [Sort](#sort), [Rewrite](#rewrite), [Discretize](#discretize), and [Clustering](#clustering).
+
 Follow these procedure to apply a transition: 
 1. From [start-transition tree](https://github.com/Genometric/GeMSE/wiki/Interface#panel-3), choose a node on which the transition should be applied.
-2. Choose a transition from `Operations` dropdown. 
+2. Choose a transition from [`Operations`](https://github.com/Genometric/GeMSE/wiki/Interface#panel-4) dropdown. 
 3. (Optional) assign a label for the transition in the `Operation Label` textbox.
 4. Set up the transition-specific parameters.
 5. Click the `Apply Operation` button.
@@ -75,7 +77,7 @@ For instance:
 
 GeMSE automatically updates the `From` and `To` labels based on the entered `break` and previously defined mappings. 
 
-The mapping registered by clicking on the `Add` button. All the defined mappings are listed in the mappings table. 
+The mapping is registered by clicking on the `Add` button. All the defined mappings are listed in the mappings table. 
 
 
 ![Discretize Options](https://raw.githubusercontent.com/Genometric/GeMSE/master/TutorialData/Options-Discretize.png)
@@ -84,19 +86,19 @@ The mapping registered by clicking on the `Add` button. All the defined mappings
 # Clustering
 
 This operation clusters data using `Agglomerative Hierarchical Clustering`. The linkage criteria options are: 
-- Single linkage
-- Average linkage 
-- Complete linkage
+- [Single linkage](https://en.wikipedia.org/wiki/Single-linkage_clustering)
+- [Average linkage](https://en.wikipedia.org/wiki/UPGMA)
+- [Complete linkage](https://en.wikipedia.org/wiki/Complete-linkage_clustering)
 
-And clustering can be applied on rows, columns, or both (requires a connection to `R` to be set a prior, see [setup page](https://github.com/Genometric/GeMSE/wiki/Connect-to-R)). The clustering metrics are: 
-- Euclidean Distance
-- Manhattan Distance
-- Earth Movers Distance
-- Chebyshev Distance
-- Canberra Distance
-- Pearson Correlation Coefficient
+And clustering can be applied on rows, columns, or both (aka [bi-clustering](https://en.wikipedia.org/wiki/Biclustering); it requires a connection to `R` to be set a prior, see [setup page](https://github.com/Genometric/GeMSE/wiki/Connect-to-R)). The clustering metrics are: 
+- [Euclidean Distance](https://en.wikipedia.org/wiki/Euclidean_distance)
+- [Manhattan Distance](https://en.wikipedia.org/wiki/Taxicab_geometry)
+- [Earth Movers Distance](https://en.wikipedia.org/wiki/Earth_mover%27s_distance)
+- [Chebyshev Distance](https://en.wikipedia.org/wiki/Chebyshev_distance)
+- [Canberra Distance](https://en.wikipedia.org/wiki/Canberra_distance)
+- [Pearson Correlation Coefficient](https://en.wikipedia.org/wiki/Pearson_correlation_coefficient)
  
-Additionally, GeMSE suggests an optimal number clusters using _Elbow_ method. If `Plot Elbow method data` is checked, it plots `percentage of variation` vs `number of clusters`, and suggest a number of clusters based on highest `percentage of variation` slope change. 
+Additionally, GeMSE suggests a number of clusters using the [_Elbow_ method](https://en.wikipedia.org/wiki/Determining_the_number_of_clusters_in_a_data_set). If `Plot Elbow method data` is checked, it plots `percentage of variation` vs `number of clusters`, and suggests a number of clusters based on highest `percentage of variation` slope change. 
 
 
 ![Clustering Options](https://raw.githubusercontent.com/Genometric/GeMSE/master/TutorialData/Options-Clustering.png)
