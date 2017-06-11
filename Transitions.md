@@ -3,7 +3,7 @@
 # Transitions and how to apply them?
 GeMSE supports the following transitions: [Extract](#extract), [Sort](#sort), [Rewrite](#rewrite), [Discretize](#discretize), and [Clustering](#clustering).
 
-Follow these procedure to apply a transition: 
+Follow these steps to apply a transition: 
 
 ![StepsToApplyATransition](https://github.com/Genometric/GeMSE/blob/master/TutorialData/Steps-To-Apply-A-Transition.png)
 
