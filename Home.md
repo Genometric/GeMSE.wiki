@@ -22,7 +22,7 @@ The GeMSE application is packed with all its dependencies. However, you need to 
 # Quick start
 
 1. Download the three dummy files from [this page](https://github.com/Genometric/GeMSE/tree/master/DemoData/Homogeneous-data).
-2. [Download](https://github.com/Genometric/GeMSE/blob/master/GeMSE/Build/GeMSE-latest-version.jar) the latest version of GeMSE, and run it by double clicking on the file. 
+2. [Download](https://github.com/Genometric/GeMSE/releases/) the latest version of GeMSE, and run it by double clicking on the file. 
 3. Goto `File > Load`, and in the opened window, browse to the folder in which the files of step #1 are downloaded.
 4. Make sure the file type is set to `Browser Extensible Data (BED)`. 
 5. Select the three files, and click `Open`. 
